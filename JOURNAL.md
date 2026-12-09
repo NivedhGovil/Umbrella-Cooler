@@ -36,7 +36,7 @@ I designed the enclosure's cap, which would house the electronics (motor, switch
 ## Electronics
 
 
-
+https://lapse.hackclub.com/timelapse/i2Xwk4GUVo23
 
 
 
