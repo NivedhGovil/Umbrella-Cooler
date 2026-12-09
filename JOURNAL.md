@@ -18,3 +18,26 @@ So then I started brainstorming.
 I now have the answers for most of the questions I posed to myself earlier. I would use Onshape to create and design an enclosure using CAD. I was thinking of creating a round box or a type of cylinder which can house the electronics. <br>  
 Coming to the electronic parts, I'll be needing a motor and a fan, of course, a switch to turn it on and off, and a battery(ies). <br> 
 However, I am still stuck on how I could attach it to the umbrella. Should I use magnetic attraction, a clamp, or a ring in which I can put my umbrella rod? 
+
+# 14 November, 2026
+
+## Sketching Version 1
+
+# 15 November, 2026
+
+## Making the cap of the enclosure
+
+I designed the enclosure's cap, which would house the electronics (motor, switch, battery, fan). I thought that it would be nice to add slits that could let air pass through and make the enclosure look cool. I designed it in Onshape CAD.
+<img width="567" height="469" alt="image" src="https://github.com/user-attachments/assets/957679db-eec8-4bec-b2f8-2f89fc844218" />
+
+
+# 16 November, 2026
+
+## Electronics
+
+
+
+
+
+
+
