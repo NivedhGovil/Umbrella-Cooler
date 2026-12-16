@@ -28,6 +28,8 @@ However, I am still stuck on how I could attach it to the umbrella. Should I use
 ## Making the cap of the enclosure
 
 I designed the enclosure's cap, which would house the electronics (motor, switch, battery, fan). I thought that it would be nice to add slits that could let air pass through and make the enclosure look cool. I designed it in Onshape CAD.
+
+
 <img width="567" height="469" alt="image" src="https://github.com/user-attachments/assets/957679db-eec8-4bec-b2f8-2f89fc844218" />
 
 
@@ -38,6 +40,20 @@ I designed the enclosure's cap, which would house the electronics (motor, switch
 
 https://lapse.hackclub.com/timelapse/i2Xwk4GUVo23
 
+# 16 December, 2026
 
+## Updating the body's shape to fit V3
+
+V3 was about a circular opening for the motor, unlike the square outline in the previous versions. 
+
+I designed the updated version in Onshape. 
+
+<img width="1393" height="1097" alt="image" src="https://github.com/user-attachments/assets/e95a1756-139d-41fa-93a7-2c0edd5196d5" />
+
+I also created the variables: 
+* BodyLength
+* BodyWidth
+* Corner_radius_curvature
+  
 
 
