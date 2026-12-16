@@ -48,7 +48,7 @@ V3 was about a circular opening for the motor, unlike the square outline in the 
 
 I designed the updated version in Onshape. 
 
-<img width="1393" height="1097" alt="image" src="https://github.com/user-attachments/assets/e95a1756-139d-41fa-93a7-2c0edd5196d5" />
+
 
 I also created the variables: 
 * BodyLength
