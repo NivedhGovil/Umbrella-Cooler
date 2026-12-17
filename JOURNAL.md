@@ -1,14 +1,14 @@
 
 # 11 November, 2026
 
-Living in Vadodara, a western region of India, the temperature is always hot, whether it's in the winters or in the summers.<br> 
+Living in Vadodara, a western region of India, the temperature is **always hot**, whether it's in the winters or in the summers. <br> 
 While coming back from school, I hold an umbrella to shade myself from the sun, but the blistering heat still catches me.
 <br> 
 <br> 
 I thought, "How could I make myself feel cool even though it's hot outside?" After a bit of thinking, an idea struck me. How about I create a small device or an enclosure which will produce air such that I can feel cold? 
 It'll be even better if that could be attached to my umbrella. 
 
-So then I started brainstorming. 
+So then I started **brainstorming**. 
 - How would I create the enclosure?
 - What electronics will I need?
 - What is the attaching mechanism?
@@ -30,15 +30,17 @@ However, I am still stuck on how I could attach it to the umbrella. Should I use
 I designed the enclosure's cap, which would house the electronics (motor, switch, battery, fan). I thought that it would be nice to add slits that could let air pass through and make the enclosure look cool. I designed it in Onshape CAD.
 
 
-<img width="567" height="469" alt="image" src="https://github.com/user-attachments/assets/957679db-eec8-4bec-b2f8-2f89fc844218" />
-
+<img width="567" height="469" alt="image" src="https://github.com/user-attachments/assets/957679db-eec8-4bec-b2f8-2f89fc844218" /> <br> 
+**Timelapse:**
+* https://lapse.hackclub.com/timelapse/7x1L_4f_VGMA
 
 # 16 November, 2026
 
 ## Electronics
 
+**Timelapse: **
+* https://lapse.hackclub.com/timelapse/i2Xwk4GUVo23
 
-https://lapse.hackclub.com/timelapse/i2Xwk4GUVo23
 
 # 16 December, 2026
 
@@ -46,14 +48,21 @@ https://lapse.hackclub.com/timelapse/i2Xwk4GUVo23
 
 V3 was about a circular opening for the motor, unlike the square outline in the previous versions. 
 
-I designed the updated version in Onshape. 
+I updated the lid and started building the box body
 
 
-
-I also created the variables: 
+I also created the **variables**: 
 * BodyLength
 * BodyWidth
 * Corner_radius_curvature
-  
+* Lid Height
+* Fan_blade_length
 
+<img width="965" height="731" alt="image" src="https://github.com/user-attachments/assets/fb15f9f5-8d84-42f6-b8af-a2f9d38b7425" />
+<img width="847" height="670" alt="image" src="https://github.com/user-attachments/assets/13c446ae-9a62-4b5e-b411-397600540b76" />
+
+
+**Timelapse:**
+* https://lapse.hackclub.com/timelapse/wllZcyxAPJL3
+* https://lapse.hackclub.com/timelapse/AtNNkcOqWF1x
 
