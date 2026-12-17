@@ -27,7 +27,7 @@ However, I am still stuck on how I could attach it to the umbrella. Should I use
 
 ## Making the cap of the enclosure
 
-I designed the enclosure's cap, which would house the electronics (motor, switch, battery, fan). I thought that it would be nice to add slits that could let air pass through and make the enclosure look cool. I designed it in Onshape CAD.
+I designed the enclosure's cap, which would house the electronics (motor, switch, battery, fan). I thought that it would be nice to add slits that could let air(and heat) pass through and make the enclosure look cool. I designed it in Onshape CAD.
 
 
 <img width="567" height="469" alt="image" src="https://github.com/user-attachments/assets/957679db-eec8-4bec-b2f8-2f89fc844218" /> <br> 
