@@ -66,3 +66,9 @@ I also created the **variables**:
 * https://lapse.hackclub.com/timelapse/wllZcyxAPJL3
 * https://lapse.hackclub.com/timelapse/AtNNkcOqWF1x
 
+# 18 December, 2026
+
+## Joining the lid and body together
+
+
+<img width="858" height="684" alt="image" src="https://github.com/user-attachments/assets/64a76141-d68c-4d51-9b3f-fd598e4bf1a0" />
