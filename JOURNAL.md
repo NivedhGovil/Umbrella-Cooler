@@ -21,7 +21,12 @@ However, I am still stuck on how I could attach it to the umbrella. Should I use
 
 # 14 November, 2026
 
-## Sketching Version 1
+## Sketching Version 1 and Version 2
+
+Version 1 was the first idea that came to my mind on the design of the enclosure. Version 1 had a cylindrical profile which was attached laterally to the umbrella's rod. I later realised that this could cause added weight to the main body, causing the system to droop down. So, I designed version 2. It has a cuboidal profile and 3 clamps, giving it more stability. There are some holes, to let heat (from the motor) escape. 
+
+<img width="750" height="900" alt="v1 and v2 sketch" src="https://github.com/user-attachments/assets/4c2e79f9-34eb-42d5-98a7-8d03972d6b48" />
+
 
 # 15 November, 2026
 
