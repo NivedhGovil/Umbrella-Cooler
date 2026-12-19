@@ -23,10 +23,10 @@ However, I am still stuck on how I could attach it to the umbrella. Should I use
 
 ## Sketching Version 1 and Version 2
 
-Version 1 was the first idea that came to my mind on the design of the enclosure. Version 1 had a cylindrical profile which was attached laterally to the umbrella's rod. I later realised that this could cause added weight to the main body, causing the system to droop down. So, I designed version 2. It has a cuboidal profile and 3 clamps, giving it more stability. There are some holes, to let heat (from the motor) escape. 
+Version 1 was the first idea that came to my mind on the design of the enclosure. Version 1 had a cylindrical profile which was attached laterally to the umbrella's rod. I later realised that this could cause added weight to the main body, causing the system to droop down. So, I designed version 2. It has a cuboidal profile and 3 clamps, giving it more stability. There are some holes, to let heat (from the motor) escape. I also designed the clamp. 
 
 <img width="750" height="900" alt="v1 and v2 sketch" src="https://github.com/user-attachments/assets/4c2e79f9-34eb-42d5-98a7-8d03972d6b48" />
-
+<img width="750" height="900" alt="Clamp Design Sketch" src="https://github.com/user-attachments/assets/20acc2a9-cdac-40c5-929f-29186e0aed62" />
 
 # 15 November, 2026
 
@@ -43,8 +43,20 @@ I designed the enclosure's cap, which would house the electronics (motor, switch
 
 ## Electronics
 
+I soldered the electronics: motor, switch, battery holder.
+
 **Timelapse:**
 * https://lapse.hackclub.com/timelapse/i2Xwk4GUVo23
+  
+<img width="897" height="1752" alt="BOM Circuit Diagram" src="https://github.com/user-attachments/assets/bc63b646-9a83-4a37-8669-7cac3055a545" />
+
+# 15 November, 2026
+
+## Calculating dimensions
+
+Using a scale, a notebook and pen, I calculated the dimensions of the enclosure's body, lid and clamp. 
+
+<img width="1058" height="1487" alt="v2 dimensions and v3" src="https://github.com/user-attachments/assets/88b9f760-9ffa-4654-ac0b-a7d5da753344" />
 
 
 # 16 December, 2026
