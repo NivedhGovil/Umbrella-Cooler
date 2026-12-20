@@ -87,5 +87,9 @@ I also created the **variables**:
 
 ## Joining the lid and body together
 
-
+I joint the lid and body using XYZ translation as the first step to making the enclosure a sliding box. 
 <img width="858" height="684" alt="image" src="https://github.com/user-attachments/assets/64a76141-d68c-4d51-9b3f-fd598e4bf1a0" />
+
+
+**Timelapse:**
+* https://lapse.hackclub.com/timelapse/JzCFLc96Ar-Z
