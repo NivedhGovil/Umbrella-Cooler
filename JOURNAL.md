@@ -87,7 +87,9 @@ I also created the **variables**:
 
 ## Joining the lid and body together
 
-I joint the lid and body using XYZ translation as the first step to making the enclosure a sliding box. 
+I joint the lid and body using XYZ translation as the first step to making the enclosure a sliding box.
+At first, I tried to joing usinng mate connectors, but it turned out to have issues, so I used the Measure tool to find the distance between one point and the other, to translate one point to the other by those XYZ distances. 
+
 <img width="858" height="684" alt="image" src="https://github.com/user-attachments/assets/64a76141-d68c-4d51-9b3f-fd598e4bf1a0" />
 
 
