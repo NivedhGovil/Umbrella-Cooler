@@ -106,7 +106,8 @@ I joined the lid and body together and made a track for the lid to slide. Now, t
 
 There is a clearance of 0.15 mm for the track. 
 <img width="1274" height="849" alt="image" src="https://github.com/user-attachments/assets/c5404c1d-f0b7-4ff1-9ade-97cb125d787a" />
-
+<img width="875" height="654" alt="image" src="https://github.com/user-attachments/assets/2c806e88-a352-4015-b15b-b6ee5d04cfe8" />
+Holes in the body are used to fasten the clamp and body together
 
 I modified the design of the vents on the lid, by adding block segments rather than thin lines. 
 <img width="859" height="756" alt="image" src="https://github.com/user-attachments/assets/eb08ebab-63c9-4d53-b212-308d23ee7a8d" />
@@ -114,8 +115,8 @@ I modified the design of the vents on the lid, by adding block segments rather t
 
 The clamp's design has been modified too. It is no longer like an arch, but semi-hexagonal. It can be fastened to the enclosure by screws(i have made their holes) and a zip-tie running through the thin free space under the semi-hexagonal cutout can be tied to the umbrella. 
 <img width="685" height="610" alt="image" src="https://github.com/user-attachments/assets/fd3d6532-a9ed-4bb4-87cd-1c07047371f7" />
+
 <img width="601" height="691" alt="image" src="https://github.com/user-attachments/assets/21e12c5d-cad0-48fe-9fcd-c41c266e199a" />
-<img width="875" height="654" alt="image" src="https://github.com/user-attachments/assets/2c806e88-a352-4015-b15b-b6ee5d04cfe8" />
 
 **Timelapse:**
 *https://lapse.hackclub.com/timelapse/rW0539l5Z9wR
