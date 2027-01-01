@@ -99,7 +99,7 @@ At first, I tried to joing usinng mate connectors, but it turned out to have iss
 
 # 26 December, 2026
 
-# Modified enclosure, lid and clamp
+## Modified enclosure, lid and clamp
 
 
 I joined the lid and body together and made a track for the lid to slide. Now, the enclosure is a sliding box. 
@@ -120,4 +120,17 @@ The clamp's design has been modified too. It is no longer like an arch, but semi
 
 **Timelapse:**
 *https://lapse.hackclub.com/timelapse/rW0539l5Z9wR
+
+
+# 1 January, 2027
+
+## Added screws, modified holes, built Assembly
+
+I first changed the size of the holes on the enclosure's body to fit the standard M3 size. I then checked the same for the clamp and made an assembly where I fastened the clamps onto the enclosure's body and the lid onto the body also.
+
+<img width="383" height="473" alt="image" src="https://github.com/user-attachments/assets/7697d9d3-f306-4c33-93f5-dad97a0eaa1b" />
+
+I then extruded a rectangle of 220 mm by 10 mm to have this place for the switch. I also put M3 screws on the holes joining the body and the clamp. 
+<img width="890" height="952" alt="image" src="https://github.com/user-attachments/assets/4b14dc55-b877-40fa-afdc-eef3131c1d3b" />
+
 
