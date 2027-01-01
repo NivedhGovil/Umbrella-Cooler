@@ -133,4 +133,5 @@ I first changed the size of the holes on the enclosure's body to fit the standar
 I then extruded a rectangle of 220 mm by 10 mm to have this place for the switch. I also put M3 screws on the holes joining the body and the clamp. 
 <img width="890" height="952" alt="image" src="https://github.com/user-attachments/assets/4b14dc55-b877-40fa-afdc-eef3131c1d3b" />
 
-
+**Timelapse:**
+* https://lapse.hackclub.com/timelapse/fMkNPfH7KFUS
